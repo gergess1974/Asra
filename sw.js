@@ -1,7 +1,7 @@
 /* sw.js — أسرة العمل
    ملاحظة مهمة: هذا الملف لا يحذف إلا الكاشات التي تبدأ بـ asra- فقط،
    حتى لا يمس أي تطبيق آخر على نفس النطاق (gergess1974.github.io). */
-const CACHE = 'asra-v5';
+const CACHE = 'asra-v7';
 const PREFIX = 'asra-';
 const CORE = ['./', './index.html'];
 
